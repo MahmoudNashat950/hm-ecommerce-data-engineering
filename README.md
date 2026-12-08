@@ -16,6 +16,10 @@ The project implements a Lakehouse architecture following the Medallion pattern:
 
 ## Architecture
 
+<img width="1408" height="768" alt="architecture (2)" src="https://github.com/user-attachments/assets/a316e400-65a9-4cb5-8a82-4a40a73889e1" />
+
+
+
 ```text
 Kaggle Dataset
       |
