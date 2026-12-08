@@ -130,6 +130,10 @@ An interactive Databricks AI/BI dashboard provides five analytical views:
 
 A Genie Agent enables natural-language questions against the Gold data model.
 
+### Dashboard Preview
+
+![H&M E-commerce Executive Dashboard](images/dashboard_overview.png)
+
 ## Important Business Definitions
 
 - **Sales Value:** The dataset's normalized recorded price value. It is not actual currency or accounting revenue.
